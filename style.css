@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main {
+    display: flex;
+    width: 4000px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: navajowhite;
+}
+
+form {
+    box-sizing: border-box;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#todo-task {
+    flex-grow: 1;
+}
